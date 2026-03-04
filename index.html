@@ -22,23 +22,30 @@
 </nav>
 
 <section id="home">
-    <h2>My Hobby: Playing Cricket</h2><br><br>
+    <h2>My Hobby: Playing Cricket</h2>
+
     <p>
         Playing cricket keeps me physically active and mentally focused.
-        It gives enjoyment and helps to build teamwork skills. <br><br>
+        It gives enjoyment and helps to build teamwork skills.
     </p>
-    <ol>
-        <li>Improves physical fitness</li>
-        <li>Enhances teamwork</li>
-        <li>Giving lot of fun </li>
-     </ol>
+
+    <ol id="hobbyList">
+        <li>Improves physical fitness <button class="deleteBtn">Delete</button></li>
+        <li>Enhances teamwork <button class="deleteBtn">Delete</button></li>
+        <li>Giving lot of fun <button class="deleteBtn">Delete</button></li>
+    </ol>
+
+    <br>
+
+    <input type="text" id="hobbyInput" placeholder="Add new hobby benefit">
+    <button id="addHobbyBtn">Add</button>
 </section>
 
 <section id="about">
     <h2>About Me</h2>
     <p>
         I am a BCA student interested in learning IT technologies.
-        I enjoy creating website.
+        I enjoy creating websites.
     </p>
 </section>
 
@@ -62,7 +69,7 @@
 
 <section id="contact">
     <h2>Contact Me</h2>
-    <form>
+    <form id="contactForm">
         <input type="text" placeholder="Name" required>
         <input type="email" placeholder="Email" required>
         <textarea placeholder="Message" required></textarea>
@@ -74,7 +81,11 @@
     <p>Connect with me</p>
     <a href="https://www.instagram.com/im_daksh122" target="_blank">Instagram</a> |
     <a href="https://github.com/daksh7660-boop" target="_blank">GitHub</a>
+
+    <p id="dateTime"></p>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
